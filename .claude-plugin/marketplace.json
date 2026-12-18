@@ -1,0 +1,17 @@
+{
+  "name": "hatbox-spy",
+  "owner": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "plugins": [
+    {
+      "name": "hatbox-spy",
+      "source": "./",
+      "description": "Know exactly how your competitor wins: their offer, their ads, where their traffic comes from and what their customers hate. Say \"set up hatbox competitor spy\" after installing."
+    }
+  ],
+  "metadata": {
+    "description": "Hatbox Competitor Spy by tryhatbox.com: Know exactly how your competitor wins: their offer, their ads, where their traffic comes from and what their customers hate. Say \"set up hatbox competitor spy\" after installing."
+  }
+}
